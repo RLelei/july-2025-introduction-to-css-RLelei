@@ -1,0 +1,52 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header styling using ID selector */
+#main-header {
+    background-color: #005f73;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #0a9396;
+}
+
+/* Subtitle styling using class selector */
+.subtitle {
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+/* Card layout using class selector */
+.card {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+    border: 2px solid #0a9396;
+    border-radius: 8px;
+
+    /* Box model demonstration */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* List styling inside card */
+.card ul {
+    padding-left: 20px;
+}
+
+/* Footer styling */
+#main-footer {
+    background-color: #005f73;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-top: 5px solid #0a9396;
+    margin-top: 30px;
+}
